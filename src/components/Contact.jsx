@@ -45,7 +45,7 @@ function GitHubIcon({ size = 24 }) {
 const contactCards = [
   {
     name: "Email Me",
-    value: "venkiede225@gmail.com",
+    value: "Have an opportunity? Let's start a conversation.",
     href: "mailto:venkiede225@gmail.com",
     icon: Mail,
     buttonText: "Email Me",
@@ -53,7 +53,7 @@ const contactCards = [
   },
   {
     name: "LinkedIn",
-    value: "linkedin.com/in/2001venki",
+    value: "Connect, collaborate and grow.",
     href: "https://www.linkedin.com/in/2001venki/",
     icon: LinkedInIcon,
     buttonText: "LinkedIn",
@@ -61,7 +61,7 @@ const contactCards = [
   },
   {
     name: "GitHub",
-    value: "github.com/venkiede",
+    value: "Ideas transformed into code.",
     href: "https://github.com/venkiede",
     icon: GitHubIcon,
     buttonText: "GitHub",
@@ -69,7 +69,7 @@ const contactCards = [
   },
   {
     name: "WhatsApp",
-    value: "+91 9492876993",
+    value: "Let's discuss ideas and build something meaningful",
     href: "https://wa.me/919492876993",
     icon: MessageCircle,
     buttonText: "Message on WhatsApp",
@@ -283,7 +283,7 @@ function Contact() {
         >
           <div className="contact-icon-wrapper"><Download size={26} /></div>
           <h3>Resume</h3>
-          <p className="contact-value">Know more about me and my experience.</p>
+          <p className="contact-value">A closer look at my skills, experience and work.</p>
           <button
             className="contact-action-btn"
             type="button"

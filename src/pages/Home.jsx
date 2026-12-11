@@ -8,9 +8,6 @@ import {
   House,
   Sun,
   Moon,
-  Code2,
-  Database,
-  Atom,
 } from "lucide-react";
 
 import Navigation from "../components/Navigation";
@@ -144,7 +141,7 @@ function HomeHero() {
           </div>
 
           <p className="hero-greeting">
-            Hello I'm
+            Hello, I&apos;m
           </p>
 
           <h1 className="hero-name">
@@ -154,14 +151,18 @@ function HomeHero() {
           </h1>
 
           <h2 className="hero-tagline">
-            Something what I can able to do and what I want to do
+            Software Developer building practical web applications and data-driven solutions with Python, React and SQL.
           </h2>
 
           <p className="hero-description">
-            I am a passionate Software Developer with expertise in
-            Python, React, and Data Engineering. I love solving
-            real-world problems and building scalable solutions.
+            I enjoy solving real-world workflow and data problems by building useful applications, developing APIs and transforming raw data into meaningful insights.
           </p>
+
+          <ul className="hero-tech-labels" aria-label="Technologies and focus areas">
+            {["Python", "React.js", "FastAPI", "SQL", "REST APIs", "Data Engineering"].map((technology) => (
+              <li key={technology}>{technology}</li>
+            ))}
+          </ul>
 
         </motion.div>
 
@@ -188,24 +189,6 @@ function HomeHero() {
                 className="profile-image"
               />
 
-            </div>
-
-            {/* Technology Icons */}
-
-            <div className="tech-icon tech-code">
-              <Code2 />
-            </div>
-
-            <div className="tech-icon tech-react">
-              <Atom />
-            </div>
-
-            <div className="tech-icon tech-python">
-              <span>Py</span>
-            </div>
-
-            <div className="tech-icon tech-database">
-              <Database />
             </div>
 
           </div>

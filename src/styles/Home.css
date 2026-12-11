@@ -261,7 +261,9 @@
 }
 
 .hero-left h2 {
-    font-size: clamp(18px, 2vw, 23px);
+    max-width: 620px;
+    font-size: clamp(18px, 1.8vw, 21px);
+    line-height: 1.5;
 
     color: var(--green);
 
@@ -276,6 +278,25 @@
     line-height: 1.9;
 
     color: var(--text-muted);
+}
+
+.hero-tech-labels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-tech-labels li {
+    padding: 6px 11px;
+    border: 1px solid var(--blue-border);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.72);
+    color: var(--dark-blue);
+    font-size: 12px;
+    font-weight: 650;
 }
 
 /* Hero labels */
@@ -766,6 +787,257 @@
     background: #493c70;
 
     color: var(--nav-accent);
+}
+
+/* Midnight blue + electric cyan dark theme. All overrides are scoped to dark mode. */
+.home-page.dark-mode {
+    --nav-accent: #38bdf8;
+    --card-border: #263b59;
+    --primary-blue: #38bdf8;
+    --dark-blue: #f1f5f9;
+    --light-blue: #0f3451;
+    --blue-border: #263b59;
+    --green: #7dd3fc;
+    --light-green: #0f3451;
+    --green-border: #263b59;
+    --purple: #38bdf8;
+    --light-purple: #1d304b;
+    --orange: #263b59;
+    --light-orange: #f1f5f9;
+    --text-dark: #f1f5f9;
+    --text-muted: #a8b5c9;
+    background: #0b1426;
+    color: #f1f5f9;
+    border-color: #263b59;
+}
+
+.home-page.dark-mode .home-header h1,
+.home-page.dark-mode .hero-left h1,
+.home-page.dark-mode .section-title,
+.home-page.dark-mode .section-card h2,
+.home-page.dark-mode .section-card h3,
+.home-page.dark-mode .project-card-header h3,
+.home-page.dark-mode .project-block h4,
+.home-page.dark-mode .experience-role,
+.home-page.dark-mode .experience-block h4,
+.home-page.dark-mode .subsection-heading,
+.home-page.dark-mode .certification-card h4,
+.home-page.dark-mode .contact-card h3,
+.home-page.dark-mode .about-degree {
+    color: #f1f5f9;
+}
+
+.home-page.dark-mode .hero-left h1 span,
+.home-page.dark-mode .hero-left .subtitle,
+.home-page.dark-mode .hero-left h2,
+.home-page.dark-mode .section-title span,
+.home-page.dark-mode .experience-org {
+    color: #38bdf8;
+}
+
+.home-page.dark-mode .hero-tech-labels li {
+    color: #dbe7f5;
+    background: #16243b;
+    border-color: #263b59;
+}
+
+.home-page.dark-mode .hero-left p,
+.home-page.dark-mode .section-card p,
+.home-page.dark-mode .about-institution,
+.home-page.dark-mode .about-card-list li,
+.home-page.dark-mode .project-block p,
+.home-page.dark-mode .project-block ul li,
+.home-page.dark-mode .experience-block ul li,
+.home-page.dark-mode .certification-card p,
+.home-page.dark-mode .contact-value,
+.home-page.dark-mode .contact-quick-meta,
+.home-page.dark-mode .contact-banner-message {
+    color: #a8b5c9;
+}
+
+.home-page.dark-mode .section-eyebrow {
+    color: #7dd3fc;
+    background: #101e33;
+    border-color: #263b59;
+}
+
+.home-page.dark-mode .section-card,
+.home-page.dark-mode .project-card,
+.home-page.dark-mode .experience-card,
+.home-page.dark-mode .certification-card,
+.home-page.dark-mode .contact-card,
+.home-page.dark-mode .contact-banner-card {
+    background: #16243b;
+    border-color: #263b59;
+    box-shadow: 0 8px 22px rgba(3, 10, 23, 0.24);
+}
+
+.home-page.dark-mode .section-card:hover,
+.home-page.dark-mode .contact-card:hover {
+    border-color: #38bdf8;
+    box-shadow: 0 12px 26px rgba(3, 10, 23, 0.32);
+}
+
+.home-page.dark-mode .card-icon-badge,
+.home-page.dark-mode .contact-icon-wrapper,
+.home-page.dark-mode .contact-banner-icon {
+    color: #38bdf8;
+    background: #0f3451;
+    border-color: #263b59;
+    box-shadow: none;
+}
+
+.home-page.dark-mode .section-card:hover .card-icon-badge,
+.home-page.dark-mode .contact-card:hover .contact-icon-wrapper {
+    color: #7dd3fc;
+    background: #1d304b;
+    border-color: #38bdf8;
+}
+
+.home-page.dark-mode .about-badge,
+.home-page.dark-mode .tech-badge,
+.home-page.dark-mode .experience-period,
+.home-page.dark-mode .skill-item-card {
+    color: #dbe7f5;
+    background: #1d304b;
+    border: 1px solid #263b59;
+}
+
+.home-page.dark-mode .skill-item-card:hover,
+.home-page.dark-mode .tech-badge:hover {
+    color: #7dd3fc;
+    background: #0f3451;
+    border-color: #38bdf8;
+}
+
+.home-page.dark-mode .skill-item-icon,
+.home-page.dark-mode .skill-item-card:hover .skill-item-icon,
+.home-page.dark-mode .project-block ul li::before,
+.home-page.dark-mode .about-card-list li::before,
+.home-page.dark-mode .experience-block ul li::before {
+    color: #38bdf8;
+    background: #e9feff;
+}
+
+.home-page.dark-mode .project-details,
+.home-page.dark-mode .experience-timeline::before {
+    border-color: #263b59;
+}
+
+.home-page.dark-mode .experience-timeline::before {
+    background: #38bdf8;
+}
+
+.home-page.dark-mode .timeline-dot {
+    background: #38bdf8;
+    border-color: #16243b;
+    box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.16);
+}
+
+.home-page.dark-mode .project-btn-primary,
+.home-page.dark-mode .contact-action-btn,
+.home-page.dark-mode .resume-thanks-button {
+    color: #f1f5f9;
+    background: #164e78;
+    border-color: #263b59;
+    box-shadow: none;
+}
+
+.home-page.dark-mode .project-btn-primary:hover,
+.home-page.dark-mode .contact-action-btn:hover,
+.home-page.dark-mode .resume-thanks-button:hover {
+    color: #7dd3fc;
+    background: #1d304b;
+    border-color: #38bdf8;
+}
+
+.home-page.dark-mode .profile-decoration {
+    background: #101e33;
+    border-color: #263b59;
+    box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.12), 0 15px 45px rgba(3, 10, 23, 0.3);
+}
+
+.home-page.dark-mode .tech-icon {
+    color: #38bdf8;
+    background: #16243b;
+    border-color: #263b59;
+    box-shadow: 0 6px 18px rgba(3, 10, 23, 0.28);
+}
+
+.home-page.dark-mode .tech-icon:hover {
+    color: #7dd3fc;
+    background: #1d304b;
+    border-color: #38bdf8;
+}
+
+.home-page.dark-mode .theme-toggle,
+.home-page.dark-mode .header-icon,
+.home-page.dark-mode .bottom-navigation {
+    color: #a8b5c9;
+    background: #101e33;
+    border-color: #263b59 !important;
+    box-shadow: 0 8px 20px rgba(3, 10, 23, 0.24);
+}
+
+.home-page.dark-mode .theme-toggle button.theme-active {
+    color: #38bdf8;
+    background: #1d304b;
+    box-shadow: none;
+}
+
+.home-page.dark-mode .header-icon:hover,
+.home-page.dark-mode .theme-toggle button:hover:not(.theme-active) {
+    color: #7dd3fc;
+    background: #1d304b;
+}
+
+.home-page.dark-mode .header-divider {
+    background: #263b59;
+}
+
+.home-page.dark-mode .bottom-navigation a,
+.home-page.dark-mode .bottom-navigation button {
+    color: #a8b5c9;
+}
+
+.home-page.dark-mode .bottom-navigation a:hover,
+.home-page.dark-mode .bottom-navigation button:hover,
+.home-page.dark-mode .bottom-navigation .active,
+.home-page.dark-mode .bottom-navigation .nav-active {
+    color: #38bdf8;
+    background: #1d304b;
+    box-shadow: none;
+}
+
+.home-page.dark-mode .nav-tooltip {
+    color: #f1f5f9;
+    background: #16243b;
+    border: 1px solid #263b59;
+}
+
+.home-page.dark-mode .resume-dialog,
+.home-page.dark-mode .resume-thanks-dialog {
+    color: #f1f5f9;
+    background: #16243b;
+    border-color: #263b59;
+}
+
+.home-page.dark-mode .resume-dialog h3,
+.home-page.dark-mode .resume-dialog label,
+.home-page.dark-mode .resume-thanks-dialog h3,
+.home-page.dark-mode .resume-thanks-dialog p {
+    color: #f1f5f9;
+}
+
+.home-page.dark-mode .resume-dialog input {
+    color: #f1f5f9;
+    background: #101e33;
+    border-color: #263b59;
+}
+
+.home-page.dark-mode .resume-thanks-icon {
+    color: #38bdf8;
+    background: #0f3451;
 }
 
 /* =========================

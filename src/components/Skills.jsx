@@ -1,106 +1,94 @@
 import { motion } from "framer-motion";
 import {
   Code2,
-  Layout,
-  Server,
-  Database,
-  Workflow,
-  BarChart3,
-  Wrench,
-  Cpu,
-  Terminal,
-  Globe,
-  Layers,
-  GitBranch,
-  FileCode2,
-  Cloud,
-  Sparkles,
-  CheckCircle2,
+  Server, Leaf, Snowflake, Workflow, ArrowLeftRight, Shuffle, Warehouse,
+  Combine, DatabaseZap, SquareFunction, ShieldCheck, GitBranch,
+  NotebookTabs, CodeXml, CloudUpload, Boxes, Network, TestTubeDiagonal,
+  FileText, Terminal, FileCode2, Database, Layout, Sparkles, Globe, Cpu,
+  Wrench, BarChart3, Paintbrush, Zap, Layers, Route, Webhook,
 } from "lucide-react";
 import "../styles/Skills.css";
 
 const skillCategories = [
   {
-    title: "Programming Languages",
-    icon: Code2,
-    skills: [
-      { name: "Python", icon: Terminal },
-      { name: "JavaScript", icon: FileCode2 },
-      { name: "SQL", icon: Database },
-    ],
-  },
-  {
-    title: "Frontend Development",
-    icon: Layout,
-    skills: [
-      { name: "React.js", icon: Sparkles },
-      { name: "Tailwind CSS", icon: Layout },
-      { name: "HTML5 & CSS3", icon: Globe },
-    ],
-  },
-  {
-    title: "Backend Development",
-    icon: Server,
-    skills: [
-      { name: "FastAPI", icon: Server },
-      { name: "Django", icon: Layers },
-      { name: "Node.js", icon: Cpu },
-      { name: "Express.js", icon: Server },
-      { name: "RESTful APIs", icon: Globe },
-    ],
-  },
-  {
-    title: "Databases",
-    icon: Database,
-    skills: [
-      { name: "MySQL", icon: Database },
-      { name: "MongoDB", icon: Database },
-      { name: "Snowflake", icon: Cloud },
-    ],
-  },
-  {
-    title: "Data Engineering",
-    icon: Workflow,
-    skills: [
-      { name: "Data Pipelines", icon: Workflow },
-      { name: "ETL / ELT Concepts", icon: Layers },
-      { name: "Data Transformation", icon: Cpu },
-      { name: "Data Warehousing", icon: Cloud },
-    ],
-  },
-  {
-    title: "Data Analytics",
-    icon: BarChart3,
-    skills: [
-      { name: "Joins & Aggregations", icon: BarChart3 },
-      { name: "Stored Procedures", icon: FileCode2 },
-      { name: "User-Defined Functions", icon: Code2 },
-      { name: "Data Validation", icon: CheckCircle2 },
-    ],
-  },
-  {
-    title: "Developer Tools",
-    icon: Wrench,
-    skills: [
-      { name: "Git", icon: GitBranch },
-      { name: "GitHub", icon: GitBranch },
-      { name: "Jupyter Notebook", icon: Terminal },
-      { name: "Python IDLE", icon: Terminal },
-      { name: "Render & Netlify", icon: Cloud },
-    ],
-  },
-  {
-    title: "Other Technical Skills",
-    icon: Cpu,
-    skills: [
-      { name: "OOP Principles", icon: Layers },
-      { name: "Data Structures", icon: Cpu },
-      { name: "Functional Testing", icon: CheckCircle2 },
-      { name: "Workflow Documentation", icon: FileCode2 },
-    ],
-  },
-];
-
+  title: "Programming Languages",
+  icon: Code2,
+  skills: [
+    { name: "Python", icon: Terminal },
+    { name: "JavaScript", icon: FileCode2 },
+    { name: "SQL", icon: Database },
+  ],
+},
+{
+  title: "Frontend Development",
+  icon: Layout,
+  skills: [
+    { name: "React.js", icon: Sparkles },
+    { name: "Tailwind CSS", icon: Paintbrush },
+    { name: "HTML5 & CSS3", icon: Globe },
+  ],
+},
+{
+  title: "Backend Development",
+  icon: Server,
+  skills: [
+    { name: "FastAPI", icon: Zap },
+    { name: "Django", icon: Layers },
+    { name: "Node.js", icon: Cpu },
+    { name: "Express.js", icon: Route },
+    { name: "RESTful APIs", icon: Webhook },
+  ],
+},
+{
+  title: "Databases",
+  icon: Database,
+  skills: [
+    { name: "MySQL", icon: Server },
+    { name: "MongoDB", icon: Leaf },
+    { name: "Snowflake", icon: Snowflake },
+  ],
+},
+{
+  title: "Data Engineering",
+  icon: Workflow,
+  skills: [
+    { name: "Data Pipelines", icon: Workflow },
+    { name: "ETL / ELT Concepts", icon: ArrowLeftRight },
+    { name: "Data Transformation", icon: Shuffle },
+    { name: "Data Warehousing", icon: Warehouse },
+  ],
+},
+{
+  title: "Data Analytics",
+  icon: BarChart3,
+  skills: [
+    { name: "Joins & Aggregations", icon: Combine },
+    { name: "Stored Procedures", icon: DatabaseZap },
+    { name: "User-Defined Functions", icon: SquareFunction },
+    { name: "Data Validation", icon: ShieldCheck },
+  ],
+},
+{
+  title: "Developer Tools",
+  icon: Wrench,
+  skills: [
+    { name: "Git", icon: GitBranch },
+    { name: "GitHub", icon: GitBranch },
+    { name: "Jupyter Notebook", icon: NotebookTabs },
+    { name: "Python IDLE", icon: CodeXml },
+    { name: "Render & Netlify", icon: CloudUpload },
+  ],
+},
+{
+  title: "Other Technical Skills",
+  icon: Cpu,
+  skills: [
+    { name: "OOP Principles", icon: Boxes },
+    { name: "Data Structures", icon: Network },
+    { name: "Functional Testing", icon: TestTubeDiagonal },
+    { name: "Workflow Documentation", icon: FileText },
+  ]
+}];
 const containerVariants = {
   hidden: {},
   visible: {

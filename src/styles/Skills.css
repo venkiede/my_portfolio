@@ -69,21 +69,23 @@
 /* Dark Mode */
 
 .home-page.dark-mode .skill-item-card {
-    background: rgba(16, 40, 36, 0.85);
+    background: rgba(36, 59, 90, 0.85);
     color: #e2e8f0;
+    border: 1px solid rgba(125, 211, 252, 0.18);
 }
 
 .home-page.dark-mode .skill-item-card:hover {
-    background: #3b2f63;
-    color: #ede9fe;
+    background: #2c4567;
+    color: #f8fafc;
+    border-color: rgba(125, 211, 252, 0.45);
 }
 
 .home-page.dark-mode .skill-item-icon {
-    color: #86efac;
+    color: #7dd3fc;
 }
 
 .home-page.dark-mode .skill-item-card:hover .skill-item-icon {
-    color: #22a447;
+    color: #bae6fd;
 }
 
 @media (min-width: 1001px) {
