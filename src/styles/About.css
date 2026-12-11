@@ -1,0 +1,222 @@
+/* =====================================================
+   SHARED SECTION LAYOUT & ABOUT SECTION STYLES
+===================================================== */
+
+.portfolio-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 5% 40px;
+    scroll-margin-top: 24px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.section-eyebrow {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: var(--primary-blue);
+    background: rgba(8, 117, 245, 0.08);
+    border: 1px solid rgba(101, 169, 255, 0.35);
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.section-header .section-title {
+    margin-bottom: 0;
+}
+
+.card-icon-badge {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    border: 1px solid var(--green-border);
+    color: #7c3aed;
+    box-shadow: 0 4px 12px rgba(0, 131, 78, 0.08);
+    transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.section-card:hover .card-icon-badge {
+    transform: scale(1.06);
+    background: #e7f8ec;
+    border-color: #a7e3b5;
+    color: #22a447;
+}
+
+/* About Intro Card */
+
+.about-intro-card {
+    margin-bottom: 24px;
+}
+
+.about-intro-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.about-intro-header h3 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.about-intro-text {
+    font-size: 15.5px;
+    line-height: 1.85;
+}
+
+/* About Grid */
+
+.about-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.about-detail-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.about-card-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.about-card-top h3 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.about-degree {
+    font-weight: 700;
+    font-size: 15.5px;
+    color: var(--dark-blue);
+}
+
+.about-institution {
+    font-size: 14.5px;
+    color: var(--text-muted);
+}
+
+.about-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.about-badge {
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid var(--green-border);
+    color: var(--dark-blue);
+}
+
+.about-card-desc {
+    font-size: 14.5px;
+    line-height: 1.75;
+}
+
+.about-card-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 0;
+}
+
+.about-card-list li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+.about-card-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #facc15;
+}
+
+/* Dark Mode */
+
+.home-page.dark-mode .section-eyebrow {
+    color: #93c5fd;
+    background: rgba(59, 130, 246, 0.15);
+    border-color: rgba(147, 197, 253, 0.3);
+}
+
+.home-page.dark-mode .card-icon-badge {
+    background: #16302b;
+    border-color: #347c60;
+    color: #86efac;
+}
+
+.home-page.dark-mode .about-degree {
+    color: #dbeafe;
+}
+
+.home-page.dark-mode .about-badge {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #347c60;
+    color: #dbeafe;
+}
+
+.home-page.dark-mode .about-card-list li {
+    color: #e2e8f0;
+}
+
+.home-page.dark-mode .about-card-list li::before {
+    background: #facc15;
+}
+
+@media (min-width: 1001px) {
+    .about-cards-grid > :nth-last-child(2) {
+        grid-column: 1 / 2;
+        margin-left: 50%;
+        width: calc(100% - 10px);
+    }
+
+    .about-cards-grid > :last-child {
+        grid-column: 2 / 3;
+        margin-left: 50%;
+        width: calc(100% - 10px);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 750px) {
+    .portfolio-section {
+        padding: 48px 12px 28px;
+    }
+
+    .about-cards-grid {
+        grid-template-columns: 1fr;
+    }
+}

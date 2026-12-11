@@ -1,0 +1,248 @@
+/* =====================================================
+   EXPERIENCE SECTION STYLES
+===================================================== */
+
+.experience-timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-left: 34px;
+}
+
+.experience-timeline::before {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 12px;
+    bottom: 12px;
+    width: 3px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, var(--primary-blue), var(--blue-border));
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-indicator {
+    position: absolute;
+    left: -34px;
+    top: 26px;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.timeline-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--primary-blue);
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 0 4px rgba(8, 117, 245, 0.22);
+}
+
+.experience-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.experience-card-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.experience-role {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dark-blue);
+    margin-bottom: 4px;
+}
+
+.experience-org {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--green);
+}
+
+.experience-period {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid var(--blue-border);
+    color: var(--dark-blue);
+}
+
+.experience-period > span:not(.experience-date-separator) {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    white-space: nowrap;
+}
+
+.experience-period small {
+    color: var(--text-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.experience-date-separator {
+    color: var(--primary-blue);
+    font-size: 16px;
+}
+
+.timeline-item {
+    padding-bottom: 2px;
+}
+
+.experience-card {
+    border-radius: 22px;
+    box-shadow: 0 8px 22px rgba(0, 131, 78, 0.08);
+}
+
+.experience-block h4 {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark-blue);
+    margin-bottom: 10px;
+}
+
+.experience-block ul {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.experience-block ul li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--text-dark);
+}
+
+.experience-block ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--primary-blue);
+}
+
+.experience-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Certifications */
+
+.certifications-wrapper {
+    margin-top: 40px;
+}
+
+.subsection-heading {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--dark-blue);
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.certification-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.certification-card h4 {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--dark-blue);
+    margin-bottom: 3px;
+}
+
+.certification-card p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+}
+
+/* Dark Mode */
+
+.home-page.dark-mode .experience-role,
+.home-page.dark-mode .experience-block h4,
+.home-page.dark-mode .subsection-heading,
+.home-page.dark-mode .certification-card h4 {
+    color: #dbeafe;
+}
+
+.home-page.dark-mode .experience-org {
+    color: #86efac;
+}
+
+.home-page.dark-mode .experience-period {
+    background: rgba(59, 130, 246, 0.16);
+    border-color: #438de8;
+    color: #dbeafe;
+}
+
+.home-page.dark-mode .experience-period small {
+    color: #b3c0d1;
+}
+
+.home-page.dark-mode .experience-block ul li {
+    color: #e2e8f0;
+}
+
+.home-page.dark-mode .certification-card p {
+    color: #b3c0d1;
+}
+
+@media (max-width: 600px) {
+    .experience-timeline {
+        padding-left: 26px;
+    }
+
+    .timeline-indicator {
+        left: -26px;
+    }
+
+    .experience-timeline::before {
+        left: 10px;
+    }
+
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+}
